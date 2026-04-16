@@ -1,59 +1,33 @@
-# InventarioApp
+# Portafolio de Evidencias - Evaluación Final
+**Materia:** Desarrollo de Aplicaciones Web / Móviles  
+**Profesor:** Trujillo
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.1.
+## Datos del Alumno
+* **Nombre:** Sebastián Sanchez
+* **Carrera:** Ingeniería en Sistemas Computacionales (Sistemas de Software)
+* **Grupo:** [DESM 5to Semestre]
 
-## Development server
+## Descripción del Proyecto
+Esta aplicación es un portafolio integral desarrollado en Angular que demuestra la integración con servicios de Google Firebase. El proyecto abarca desde la autenticación de usuarios hasta la gestión de bases de datos NoSQL en tiempo real y el consumo de APIs externas.
 
-To start a local development server, run:
+## Actividades Integradas
+El proyecto contiene la implementación funcional de las siguientes Actividades de Aprendizaje:
 
-```bash
-ng serve
-```
+1.  **AA 3.3 Conociendo Firebase:** Configuración inicial y vinculación del proyecto.
+2.  **AA 3.3.1 - 3.3.3:** Entorno, verificación e integración en Angular.
+3.  **AA 3.3.4 Login y Registro:** Sistema de autenticación con Firebase Auth.
+4.  **AA 3.5 CRUD Firestore:** Gestión completa de documentos (Crear, Leer, Actualizar, Eliminar) utilizando Cloud Firestore.
+5.  **AA 3.6 Integración de APIs:** Comunicación con servicios externos mediante el módulo HTTP de Angular.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Tecnologías Utilizadas
+* **Angular** (Versión 17/18 según corresponda)
+* **Firebase** (Authentication & Firestore)
+* **TypeScript**
+* **Bootstrap / Angular Material** (El que hayas usado)
 
-## Code scaffolding
+## Pasos para ejecutar el proyecto
+Para correr este proyecto localmente, sigue estos pasos:
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+1. **Clonar el repositorio:**
+   ```bash
+   git clone [URL_DE_TU_REPOhttps://github.com/sebxssj/Portafolio-Angular-Firebase-Sebas.gitSITORIO]
